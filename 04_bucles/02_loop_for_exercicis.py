@@ -43,6 +43,13 @@ print(paraules_llargues)
 # paraules = ["casa", "arbre", "sol", "elefant", "lluna", "cotxe"]
 # Demana a l'usuari que introdueixi una lletra.
 # Compta quantes paraules de la llista comencen per aquesta lletra (sense diferenciar majúscules/minúscules).
+lletra = input("Introdueix una lletra: ")
+paraules = ["casa", "arbre", "sol", "elefant", "lluna", "cotxe"]
+comptador = 0
+for paraula in paraules:
+   if paraula.lower().startswith(lletra.lower()):
+       comptador += 1
+print(f"Hi ha {comptador} paraules que comencen per la lletra {lletra}")
 
 # Exercici 6: Mesures de tensió d'un sensor
 # Durant una prova s'han registrat les tensions següents (en volts):
