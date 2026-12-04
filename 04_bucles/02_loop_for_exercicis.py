@@ -11,6 +11,12 @@ for numero in range(2, 21, 2):  # range(inici, final, pas)
 # Donada la llista de números següent:
 # numeros = [10, 20, 30, 40, 50]
 # Calcula la mitjana dels números fent servir un bucle for.
+numeros = [10, 20, 30, 40, 50]
+suma = 0
+for numero in numeros:
+    suma += numero
+mitjana = suma / len(numeros)
+print(f"\nExercici 2: La mitjana és {mitjana}")
 
 # Exercici 3: Buscar el màxim d'una llista
 # Donada la llista de números següent:
