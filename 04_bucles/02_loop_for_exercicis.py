@@ -55,6 +55,12 @@ print(f"Hi ha {comptador} paraules que comencen per la lletra {lletra}")
 # Durant una prova s'han registrat les tensions següents (en volts):
 # tensions = [4.8, 5.0, 5.1, 4.9, 5.2]
 # Fent servir un bucle for, calcula la tensió mitjana i imprimeix-la.
+tensions = [4.8, 5.0, 5.1, 4.9, 5.2]
+suma = 0
+for tensio in tensions:
+    suma = suma + tensio
+mitjana = suma / len(tensions)
+print(f"La tensió mitjana és {mitjana}")
 
 # Exercici 7: Corrent en resistències
 # En un circuit s'aplica una tensió de 12 V a aquestes resistències:
