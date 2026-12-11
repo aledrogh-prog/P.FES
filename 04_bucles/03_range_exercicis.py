@@ -11,10 +11,11 @@ for numero in range (1, 11):
 # Imprimeix tots els números senars entre 1 i 20 (inclosos) fent servir un bucle for i range().
 for numero in range (1, 21, 2):
     print(numero)
-    
+
 # Exercici 3: Imprimir múltiples de 5
 # Imprimeix els múltiples de 5 des del 5 fins al 50 (inclosos) fent servir un bucle for i range().
-
+for numero in range (5, 51, 5):
+    print(numero)
 # Exercici 4: Imprimir números en ordre invers
 # Imprimeix els números del 10 a l'1 (inclosos) en ordre invers fent servir un bucle for i range().
 
