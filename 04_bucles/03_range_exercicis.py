@@ -4,10 +4,14 @@
 
 # Exercici 1: Imprimir números de l'1 al 10
 # Imprimeix els números de l'1 al 10 (inclosos) fent servir un bucle for i range().
+for numero in range (1, 11):
+    print (numero)
 
 # Exercici 2: Imprimir números senars de l'1 al 20
 # Imprimeix tots els números senars entre 1 i 20 (inclosos) fent servir un bucle for i range().
-
+for numero in range (1, 21, 2):
+    print(numero)
+    
 # Exercici 3: Imprimir múltiples de 5
 # Imprimeix els múltiples de 5 des del 5 fins al 50 (inclosos) fent servir un bucle for i range().
 
