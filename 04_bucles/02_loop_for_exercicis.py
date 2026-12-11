@@ -23,7 +23,7 @@ print(f"\nExercici 2: La mitjana és {mitjana}")
 # numeros = [15, 5, 25, 10, 20]
 # Troba el número màxim de la llista fent servir un bucle for.
 numeros = [15, 5, 25, 10, 20]
-maxim = numero[0]
+maxim = numeros[0]
 for numero in numeros:
     if maxim < numero:
        maxim = numero
